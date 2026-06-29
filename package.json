@@ -1,0 +1,21 @@
+{
+  "name": "grandstay-hms",
+  "version": "1.0.0",
+  "description": "GrandStay Hotel — Full Stack Hotel Management System (BTEC Unit 25)",
+  "main": "server/index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning server/index.js",
+    "dev": "node --watch --disable-warning=ExperimentalWarning server/index.js"
+  },
+  "engines": {
+    "node": ">=22.13"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "bcryptjs": "^2.4.3",
+    "jsonwebtoken": "^9.0.2"
+  },
+  "author": "StayTech Solutions",
+  "license": "MIT"
+}
